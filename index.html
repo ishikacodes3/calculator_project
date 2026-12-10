@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="main">
+
+        <div class="display">
+            <input type="text" id="result" readonly>
+        </div>
+
+        <table>
+            <tbody>
+
+                <tr>
+                    <td><button onclick="backspace()">⌫</button></td>
+                    <td><button onclick="showClear()" class="ac">AC</button></td>
+                    <td><button onclick="showOperator('/')">÷</button></td>
+                    <td><button onclick="showOperator('*')">×</button></td>
+                </tr>
+
+                <tr>
+                    <td><button onclick="showNumber(7)">7</button></td>
+                    <td><button onclick="showNumber(8)">8</button></td>
+                    <td><button onclick="showNumber(9)">9</button></td>
+                    <td><button onclick="showOperator('-')">−</button></td>
+                </tr>
+
+                <tr>
+                    <td><button onclick="showNumber(4)">4</button></td>
+                    <td><button onclick="showNumber(5)">5</button></td>
+                    <td><button onclick="showNumber(6)">6</button></td>
+                    <td><button onclick="showOperator('+')">+</button></td>
+                </tr>
+
+                <tr>
+                    <td><button onclick="showNumber(1)">1</button></td>
+                    <td><button onclick="showNumber(2)">2</button></td>
+                    <td><button onclick="showNumber(3)">3</button></td>
+                    <td rowspan="2">
+                        <button onclick="calculate()" class="equal">=</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">
+                        <button onclick="showNumber(0)">0</button>
+                    </td>
+                    <td><button onclick="showNumber('.')">.</button></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>
